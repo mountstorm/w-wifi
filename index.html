@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>w-wifi · Ole Miss</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%232eb85c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" aria-label="Map of the University of Mississippi campus"></div>
+
+<section id="gate" class="card center" hidden>
+  <h1>Campus WiFi only</h1>
+  <p>WiFi speeds are only shown for university networks — not private ones like home or office WiFi, and not cellular.</p>
+  <p class="muted">Connect to the campus network (eduroam or the university's WiFi) and reload.</p>
+</section>
+
+<section id="intro" class="card center" hidden>
+  <h1>w-wifi <span class="muted">· Ole Miss</span></h1>
+  <p>See which buildings have the fastest WiFi right now, from students' own tests.</p>
+  <p class="privacy">🔒 Your location is used once, on your device, to find the nearest building. It is <b>not saved or tracked</b> — no accounts, no cookies. A test sends only the building and four speed numbers; the test itself runs against Cloudflare's public speed servers.</p>
+  <button id="allow" class="primary">Use my location</button>
+  <button id="skip" class="link">Just show the map</button>
+</section>
+
+<section id="panel" class="card" hidden>
+  <div id="status"></div>
+  <label id="where" hidden>You're in <select id="bld"></select></label>
+  <button id="test" class="primary" hidden>Test my WiFi here</button>
+  <ul id="nearby"></ul>
+  <ul class="legend" aria-label="Download speed legend">
+    <li class="g-dark">300+</li><li class="g-med">150</li><li class="g-light">75</li><li class="y-light">50</li><li class="y-med">30</li><li class="y-dark">15</li><li class="r-light">8</li><li class="r-med">3</li><li class="r-dark">&lt;3</li><span class="muted">Mbps ↓</span>
+  </ul>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

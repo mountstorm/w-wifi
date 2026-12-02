@@ -1,0 +1,12 @@
+{
+  "name": "w-wifi",
+  "private": true,
+  "type": "module",
+  "description": "Crowd-sourced campus WiFi heatmap",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "dev:campus": "DEV_FAKE_IP=130.74.1.1 node scripts/serve.js",
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=20" }
+}

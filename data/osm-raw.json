@@ -1,0 +1,2880 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-02T19:26:04Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 135662222,
+  "center": {
+    "lat": 34.3621532,
+    "lon": -89.5393253
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "100",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Coliseum Loop",
+    "building": "yes",
+    "leisure": "stadium",
+    "loc_name": "Tad Pad",
+    "name": "Tad Smith Coliseum",
+    "sport": "basketball",
+    "wikidata": "Q7674252"
+  }
+},
+{
+  "type": "way",
+  "id": 187869326,
+  "center": {
+    "lat": 34.3658601,
+    "lon": -89.5343008
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1974",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "name": "Croft Institute for International Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 187869327,
+  "center": {
+    "lat": 34.3669905,
+    "lon": -89.5343655
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "218",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Student Union Drive",
+    "alt_name": "Gertrude C. Ford Ole Miss Student Union;Union",
+    "building": "university",
+    "name": "Ole Miss Student Union"
+  }
+},
+{
+  "type": "way",
+  "id": 187869328,
+  "center": {
+    "lat": 34.3666645,
+    "lon": -89.5352932
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1920",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "amenity": "place_of_worship",
+    "building": "university",
+    "name": "Fulton Chapel",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 187869639,
+  "center": {
+    "lat": 34.3654520,
+    "lon": -89.5360960
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1848",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "building:levels": "3",
+    "building:levels:underground": "1",
+    "name": "The Lyceum",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 188498461,
+  "center": {
+    "lat": 34.3648803,
+    "lon": -89.5391656
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "501",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Bishop Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188498471,
+  "center": {
+    "lat": 34.3657645,
+    "lon": -89.5395400
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "60",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "amenity": "place_of_worship",
+    "building": "university",
+    "name": "Paris-Yates Chapel",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 188498492,
+  "center": {
+    "lat": 34.3679585,
+    "lon": -89.5408125
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "207",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "comment": "University Police Department",
+    "name": "Kinard Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188498900,
+  "center": {
+    "lat": 34.3653957,
+    "lon": -89.5373905
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "20",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Library Lane",
+    "amenity": "library",
+    "building": "university",
+    "check_date:opening_hours": "2025-05-01",
+    "name": "John Davis Williams Library",
+    "opening_hours": "Mo-Th 07:30-24:00; Fr 07:30-17:00; Su 12:00-24:00; Sa 10:00-18:00",
+    "website": "https://olemiss.edu/depts/general_library/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 188504263,
+  "center": {
+    "lat": 34.3646393,
+    "lon": -89.5375764
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "617",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Martindale-Cole Student Services Center"
+  }
+},
+{
+  "type": "way",
+  "id": 188504264,
+  "center": {
+    "lat": 34.3646716,
+    "lon": -89.5360056
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1806",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "name": "Brevard Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188504265,
+  "center": {
+    "lat": 34.3646655,
+    "lon": -89.5334263
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "30",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "building:levels": "5",
+    "name": "Shoemaker Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188507255,
+  "center": {
+    "lat": 34.3667980,
+    "lon": -89.5384349
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "205",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Falkner Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188507257,
+  "center": {
+    "lat": 34.3667171,
+    "lon": -89.5387062
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "193",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Barr Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188507367,
+  "center": {
+    "lat": 34.3666706,
+    "lon": -89.5381886
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "219",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Howry Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826778,
+  "center": {
+    "lat": 34.3634122,
+    "lon": -89.5372449
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "642",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "layer": "1",
+    "leisure": "sports_centre",
+    "name": "Turner Center",
+    "sport": "multi;swimming"
+  }
+},
+{
+  "type": "way",
+  "id": 188826779,
+  "center": {
+    "lat": 34.3664928,
+    "lon": -89.5407686
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "84",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "dormitory",
+    "name": "Hedleston Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826780,
+  "center": {
+    "lat": 34.3663977,
+    "lon": -89.5404975
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "90",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "dormitory",
+    "name": "Garland Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826782,
+  "center": {
+    "lat": 34.3664489,
+    "lon": -89.5410562
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "66",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "dormitory",
+    "name": "Mayes Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826906,
+  "center": {
+    "lat": 34.3668309,
+    "lon": -89.5398503
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "133",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Vardaman Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826907,
+  "center": {
+    "lat": 34.3667739,
+    "lon": -89.5393442
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "157",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Hill Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826908,
+  "center": {
+    "lat": 34.3668531,
+    "lon": -89.5390187
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "176",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Leavell Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188826909,
+  "center": {
+    "lat": 34.3669006,
+    "lon": -89.5395580
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "145",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Longstreet Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188827023,
+  "center": {
+    "lat": 34.3707505,
+    "lon": -89.5367928
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "635",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "dormitory",
+    "name": "Martin Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188827024,
+  "center": {
+    "lat": 34.3707497,
+    "lon": -89.5375038
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "635",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "dormitory",
+    "name": "Stockard Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 188827026,
+  "center": {
+    "lat": 34.3662430,
+    "lon": -89.5389286
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "218",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "layer": "-1",
+    "location": "surface",
+    "name": "Paul B. Johnson, Sr. Commons"
+  }
+},
+{
+  "type": "way",
+  "id": 188827132,
+  "center": {
+    "lat": 34.3654686,
+    "lon": -89.5288752
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "351",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "name": "Ford Center for the Performing Arts"
+  }
+},
+{
+  "type": "way",
+  "id": 271772349,
+  "center": {
+    "lat": 34.3583075,
+    "lon": -89.5483684
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "850",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Insight Park Avenue",
+    "building": "yes",
+    "name": "Insight Park"
+  }
+},
+{
+  "type": "way",
+  "id": 271772894,
+  "center": {
+    "lat": 34.3583273,
+    "lon": -89.5450661
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "972",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hathorn Road",
+    "building": "yes",
+    "name": "Gillom Sports Center"
+  }
+},
+{
+  "type": "way",
+  "id": 271948932,
+  "center": {
+    "lat": 34.3634603,
+    "lon": -89.5474770
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "yes",
+    "name": "Campus Walk Building A"
+  }
+},
+{
+  "type": "way",
+  "id": 271948955,
+  "center": {
+    "lat": 34.3636163,
+    "lon": -89.5468087
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building J"
+  }
+},
+{
+  "type": "way",
+  "id": 271948956,
+  "center": {
+    "lat": 34.3640348,
+    "lon": -89.5468034
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building I"
+  }
+},
+{
+  "type": "way",
+  "id": 271948957,
+  "center": {
+    "lat": 34.3640262,
+    "lon": -89.5473872
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building H"
+  }
+},
+{
+  "type": "way",
+  "id": 271948958,
+  "center": {
+    "lat": 34.3640653,
+    "lon": -89.5479920
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building E"
+  }
+},
+{
+  "type": "way",
+  "id": 271949165,
+  "center": {
+    "lat": 34.3644647,
+    "lon": -89.5480019
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building F"
+  }
+},
+{
+  "type": "way",
+  "id": 271949166,
+  "center": {
+    "lat": 34.3645285,
+    "lon": -89.5472144
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "residential",
+    "name": "Campus Walk Building G"
+  }
+},
+{
+  "type": "way",
+  "id": 271950756,
+  "center": {
+    "lat": 34.3657102,
+    "lon": -89.5451938
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "100",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chancellor Drive",
+    "building": "yes",
+    "name": "Carrier House"
+  }
+},
+{
+  "type": "way",
+  "id": 271950830,
+  "center": {
+    "lat": 34.3627224,
+    "lon": -89.5442154
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "131",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "West Road",
+    "building": "yes",
+    "name": "Married Student Housing #134"
+  }
+},
+{
+  "type": "way",
+  "id": 271950831,
+  "center": {
+    "lat": 34.3632965,
+    "lon": -89.5440935
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "West Road",
+    "building": "yes",
+    "name": "Married Student Housing"
+  }
+},
+{
+  "type": "way",
+  "id": 271952175,
+  "center": {
+    "lat": 34.3665844,
+    "lon": -89.5445913
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "171",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Phi Kappa Tau House"
+  }
+},
+{
+  "type": "way",
+  "id": 271952186,
+  "center": {
+    "lat": 34.3668336,
+    "lon": -89.5435127
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "60",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Kappa Alpha House"
+  }
+},
+{
+  "type": "way",
+  "id": 271952190,
+  "center": {
+    "lat": 34.3668448,
+    "lon": -89.5427569
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "97",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Data Center"
+  }
+},
+{
+  "type": "way",
+  "id": 271952366,
+  "center": {
+    "lat": 34.3661053,
+    "lon": -89.5429439
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "49",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Guyton Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952673,
+  "center": {
+    "lat": 34.3657303,
+    "lon": -89.5414176
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "42",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Magnolia Drive",
+    "building": "yes",
+    "name": "Palmer/Salloum Tennis Center"
+  }
+},
+{
+  "type": "way",
+  "id": 271952690,
+  "center": {
+    "lat": 34.3665890,
+    "lon": -89.5417968
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "84",
+    "addr:postcode": "38677",
+    "addr:street": "Rebel Drive",
+    "building": "yes",
+    "name": "Powers Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952806,
+  "center": {
+    "lat": 34.3672300,
+    "lon": -89.5411165
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "194",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "building:levels": "2",
+    "description": "University Communications",
+    "name": "Sam-Gerard Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952807,
+  "center": {
+    "lat": 34.3669772,
+    "lon": -89.5414531
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "37",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Baxter Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952808,
+  "center": {
+    "lat": 34.3669139,
+    "lon": -89.5408039
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "79",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Dormitory Row West",
+    "building": "university",
+    "name": "Lester Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952830,
+  "center": {
+    "lat": 34.3671682,
+    "lon": -89.5383103
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "352",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "George Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 271952906,
+  "center": {
+    "lat": 34.3705335,
+    "lon": -89.5386916
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "242",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Student Housing Service Building Road",
+    "building": "yes",
+    "name": "Student Housing Service Building"
+  }
+},
+{
+  "type": "way",
+  "id": 271954041,
+  "center": {
+    "lat": 34.3651317,
+    "lon": -89.5428399
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "304",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Phi Delta Theta House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954042,
+  "center": {
+    "lat": 34.3645993,
+    "lon": -89.5429320
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "266",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "West Road",
+    "building": "university",
+    "name": "Kappa Sigma House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954050,
+  "center": {
+    "lat": 34.3643186,
+    "lon": -89.5422720
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "61",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "South Poole Drive",
+    "building": "university",
+    "name": "Sigma Nu House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954051,
+  "center": {
+    "lat": 34.3642263,
+    "lon": -89.5417137
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "97",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "South Poole Drive",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Delta Psi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954052,
+  "center": {
+    "lat": 34.3649862,
+    "lon": -89.5421142
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "352",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Delta Kappa Epsilon House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954053,
+  "center": {
+    "lat": 34.3648303,
+    "lon": -89.5417086
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "376",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Phi Kappa Psi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954088,
+  "center": {
+    "lat": 34.3627002,
+    "lon": -89.5424233
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "481",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chucky Mullins Drive",
+    "building": "university",
+    "name": "Robert C Khayat Law Center"
+  }
+},
+{
+  "type": "way",
+  "id": 271954127,
+  "center": {
+    "lat": 34.3646390,
+    "lon": -89.5406882
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "436",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "name": "Sigma Pi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954128,
+  "center": {
+    "lat": 34.3645802,
+    "lon": -89.5403559
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "460",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Pi Kappa Phi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954153,
+  "center": {
+    "lat": 34.3640456,
+    "lon": -89.5410021
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "121",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "South Poole Drive",
+    "building": "university",
+    "name": "Sigma Chi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954154,
+  "center": {
+    "lat": 34.3639892,
+    "lon": -89.5404587
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "5",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "building": "university",
+    "name": "Beta Theta Pi House"
+  }
+},
+{
+  "type": "way",
+  "id": 271954169,
+  "center": {
+    "lat": 34.3609013,
+    "lon": -89.5436440
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "253",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chucky Mullins Drive",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Married Student Housing #108"
+  }
+},
+{
+  "type": "way",
+  "id": 271954170,
+  "center": {
+    "lat": 34.3605736,
+    "lon": -89.5438664
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "229",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chucky Mullins Drive",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Married Student Housing #110"
+  }
+},
+{
+  "type": "way",
+  "id": 271954171,
+  "center": {
+    "lat": 34.3602268,
+    "lon": -89.5439689
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "205",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chucky Mullins Drive",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Married Student Housing #112"
+  }
+},
+{
+  "type": "way",
+  "id": 271954195,
+  "center": {
+    "lat": 34.3582925,
+    "lon": -89.5430884
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "36",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hill Dr",
+    "building": "university",
+    "name": "Gillom Basketball Practice Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 271954335,
+  "center": {
+    "lat": 34.3606438,
+    "lon": -89.5419667
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chucky Mullins Drive",
+    "building": "university",
+    "name": "Jamie L Whitten National Center for Physical Accoustics"
+  }
+},
+{
+  "type": "way",
+  "id": 272054054,
+  "center": {
+    "lat": 34.3643648,
+    "lon": -89.5394100
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "520",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Fraternity Row",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Sigma Alpha Epsilon House",
+    "website": "https://greeks.olemiss.edu/chapters/"
+  }
+},
+{
+  "type": "way",
+  "id": 272054056,
+  "center": {
+    "lat": 34.3639769,
+    "lon": -89.5397226
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "8",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "building": "university",
+    "name": "Alpha Tau Omega House"
+  }
+},
+{
+  "type": "way",
+  "id": 272125531,
+  "center": {
+    "lat": 34.3589726,
+    "lon": -89.5415599
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "6",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Jeanette Phillips Drive",
+    "building": "university",
+    "name": "National Food Service Management Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 272125814,
+  "center": {
+    "lat": 34.3579799,
+    "lon": -89.5409853
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "122",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Jeanette Phillips Drive",
+    "building": "university",
+    "name": "Small Business Development Center"
+  }
+},
+{
+  "type": "way",
+  "id": 272125973,
+  "center": {
+    "lat": 34.3581925,
+    "lon": -89.5407191
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "134",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Jeanette Phillips Drive",
+    "building": "university",
+    "name": "National Center for Computational Hydroscience Annex 1"
+  }
+},
+{
+  "type": "way",
+  "id": 272126042,
+  "center": {
+    "lat": 34.3579655,
+    "lon": -89.5401631
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "164",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Jeanette Phillips Drive",
+    "building": "university",
+    "name": "Procurement Services Building"
+  }
+},
+{
+  "type": "way",
+  "id": 272129191,
+  "center": {
+    "lat": 34.3579742,
+    "lon": -89.5336758
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "61",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hickory Lane",
+    "building": "yes",
+    "name": "Landscape Services Building"
+  }
+},
+{
+  "type": "way",
+  "id": 272129540,
+  "center": {
+    "lat": 34.3588795,
+    "lon": -89.5336147
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "91",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hickory Lane",
+    "building": "yes",
+    "name": "Health and Safety Building"
+  }
+},
+{
+  "type": "way",
+  "id": 272129562,
+  "center": {
+    "lat": 34.3597274,
+    "lon": -89.5335195
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "158",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hickory Lane",
+    "building": "yes",
+    "name": "Johnny Williams Generation Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 273062269,
+  "center": {
+    "lat": 34.3633172,
+    "lon": -89.5321005
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "920",
+    "addr:postcode": "38677",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Library Annex"
+  }
+},
+{
+  "type": "way",
+  "id": 273062806,
+  "center": {
+    "lat": 34.3631954,
+    "lon": -89.5325863
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "908",
+    "addr:postcode": "38677",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Intercollegiate Athletic Offices"
+  }
+},
+{
+  "type": "way",
+  "id": 273062807,
+  "center": {
+    "lat": 34.3634084,
+    "lon": -89.5331456
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "872",
+    "addr:postcode": "38677",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Game Day Tickets"
+  }
+},
+{
+  "type": "way",
+  "id": 282547798,
+  "center": {
+    "lat": 34.3652916,
+    "lon": -89.5390935
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "30",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "building": "university",
+    "name": "Bondurant Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 282547800,
+  "center": {
+    "lat": 34.3652047,
+    "lon": -89.5382309
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "30",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "building": "university",
+    "name": "Bondurant Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 282547852,
+  "center": {
+    "lat": 34.3652560,
+    "lon": -89.5386592
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "30",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Chapel Lane",
+    "building": "university",
+    "name": "Bondurant Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 282549381,
+  "center": {
+    "lat": 34.3659570,
+    "lon": -89.5374849
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "24",
+    "addr:postcode": "38677",
+    "addr:street": "Galtney-Lott Plaza",
+    "building": "university",
+    "name": "Weir Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 282549589,
+  "center": {
+    "lat": 34.3659489,
+    "lon": -89.5369358
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "54",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Galtney-Lott Plaza",
+    "building": "university",
+    "name": "Graduate House"
+  }
+},
+{
+  "type": "way",
+  "id": 309458819,
+  "center": {
+    "lat": 34.3694574,
+    "lon": -89.5450565
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "1101",
+    "addr:postcode": "38655",
+    "addr:street": "Jackson Avenue West",
+    "amenity": "bank",
+    "building": "yes",
+    "name": "Mississippi Federal Credit Union",
+    "phone": "+1 662 236 9099",
+    "website": "https://msfcu.us/"
+  }
+},
+{
+  "type": "way",
+  "id": 309458929,
+  "center": {
+    "lat": 34.3686824,
+    "lon": -89.5472160
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "1113",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue West",
+    "amenity": "bank",
+    "building": "yes",
+    "name": "FNB Oxford",
+    "phone": "+1 662 234 2821",
+    "website": "https://www.fnboxford.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 313153529,
+  "center": {
+    "lat": 34.3656315,
+    "lon": -89.5332361
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "49",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Grove Pavillion"
+  }
+},
+{
+  "type": "way",
+  "id": 318249786,
+  "center": {
+    "lat": 34.3580743,
+    "lon": -89.5405479
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "146",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Jeanette Phillips Drive",
+    "building": "university",
+    "name": "National Center for Computational Hydroscience Annex 2"
+  }
+},
+{
+  "type": "way",
+  "id": 318264026,
+  "center": {
+    "lat": 34.3641775,
+    "lon": -89.5284159
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "350",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Music Buiding"
+  }
+},
+{
+  "type": "way",
+  "id": 318264455,
+  "center": {
+    "lat": 34.3639912,
+    "lon": -89.5266991
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "406",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Brandt Memory House"
+  }
+},
+{
+  "type": "way",
+  "id": 318264456,
+  "center": {
+    "lat": 34.3637186,
+    "lon": -89.5264375
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "406",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Carriage House"
+  }
+},
+{
+  "type": "way",
+  "id": 318264530,
+  "center": {
+    "lat": 34.3643647,
+    "lon": -89.5260637
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "410",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Walton-Young House"
+  }
+},
+{
+  "type": "way",
+  "id": 318264954,
+  "center": {
+    "lat": 34.3642668,
+    "lon": -89.5253082
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "412",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "yes",
+    "name": "University of Mississippi Museum",
+    "operator": "University of Mississippi",
+    "phone": "+1 662 915 7073",
+    "tourism": "museum",
+    "website": "https://museum.olemiss.edu/",
+    "wikidata": "Q7895820",
+    "wikipedia": "en:University of Mississippi Museum"
+  }
+},
+{
+  "type": "way",
+  "id": 318265043,
+  "center": {
+    "lat": 34.3651471,
+    "lon": -89.5265641
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "416",
+    "addr:postcode": "38655-3806",
+    "addr:state": "MS",
+    "addr:street": "South 5th Street",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "denomination": "roman_catholic",
+    "diocese": "Jackson",
+    "ele": "147",
+    "fax": "+1 662-234-6079",
+    "name": "Saint John Catholic Church",
+    "phone": "+1 662-234-6073",
+    "religion": "christian",
+    "website": "https://www.stjohnoxford.org/"
+  }
+},
+{
+  "type": "way",
+  "id": 318266371,
+  "center": {
+    "lat": 34.3677160,
+    "lon": -89.5279723
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "102",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Depot Street",
+    "building": "yes",
+    "historic": "building",
+    "name": "University-Oxford Depot"
+  }
+},
+{
+  "type": "way",
+  "id": 318269701,
+  "center": {
+    "lat": 34.3677956,
+    "lon": -89.5387919
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "363B",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Minor Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318269856,
+  "center": {
+    "lat": 34.3677475,
+    "lon": -89.5381730
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "363A",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Burns Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318269857,
+  "center": {
+    "lat": 34.3681849,
+    "lon": -89.5380513
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "363C",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Pittman Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318273636,
+  "center": {
+    "lat": 34.3645644,
+    "lon": -89.5368447
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "31",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Library Lane",
+    "building": "university",
+    "name": "Lewis Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318273664,
+  "center": {
+    "lat": 34.3642889,
+    "lon": -89.5365121
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "677",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Kennon Observatory",
+    "wikidata": "Q6390934"
+  }
+},
+{
+  "type": "way",
+  "id": 318273959,
+  "center": {
+    "lat": 34.3641789,
+    "lon": -89.5358730
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1784",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "layer": "-2",
+    "name": "Center for Manufacturing Excellence"
+  }
+},
+{
+  "type": "way",
+  "id": 318273986,
+  "center": {
+    "lat": 34.3642391,
+    "lon": -89.5350532
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1764",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "layer": "1",
+    "name": "Carrier Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318274354,
+  "center": {
+    "lat": 34.3643513,
+    "lon": -89.5341308
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1716",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Hume Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318274467,
+  "center": {
+    "lat": 34.3654443,
+    "lon": -89.5337258
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "31",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Ventress Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318275096,
+  "center": {
+    "lat": 34.3645587,
+    "lon": -89.5314903
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "140",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Avenue",
+    "building": "university",
+    "name": "Coulter Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318275673,
+  "center": {
+    "lat": 34.3671563,
+    "lon": -89.5350542
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "168",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Cross Street",
+    "building": "university",
+    "name": "Isom Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318275683,
+  "center": {
+    "lat": 34.3674493,
+    "lon": -89.5353721
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "144",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Cross Street",
+    "building": "university",
+    "name": "Barnard Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318275708,
+  "center": {
+    "lat": 34.3670783,
+    "lon": -89.5355902
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "120",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Cross Street",
+    "building": "university",
+    "name": "Somerville Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318276224,
+  "center": {
+    "lat": 34.3675127,
+    "lon": -89.5372618
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "400",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "V. B. Harrison Student Health Center"
+  }
+},
+{
+  "type": "way",
+  "id": 318276286,
+  "center": {
+    "lat": 34.3671831,
+    "lon": -89.5366174
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "85",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Cross Street",
+    "building": "university",
+    "name": "Meek Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318276618,
+  "center": {
+    "lat": 34.3655483,
+    "lon": -89.5304779
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "689",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Grove Loop",
+    "building": "university",
+    "name": "E. F. Yerby Conference Center"
+  }
+},
+{
+  "type": "way",
+  "id": 318277030,
+  "center": {
+    "lat": 34.3662109,
+    "lon": -89.5308486
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "651",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Grove Loop",
+    "building": "university",
+    "name": "Triplett Alumni Center"
+  }
+},
+{
+  "type": "way",
+  "id": 318277221,
+  "center": {
+    "lat": 34.3664608,
+    "lon": -89.5300930
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "120",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Alumni Drive",
+    "building": "university",
+    "name": "The Inn at Ole Miss"
+  }
+},
+{
+  "type": "way",
+  "id": 318280064,
+  "center": {
+    "lat": 34.3668761,
+    "lon": -89.5311206
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "615",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Grove Loop",
+    "building": "university",
+    "layer": "1",
+    "name": "Lamar Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318280244,
+  "center": {
+    "lat": 34.3689293,
+    "lon": -89.5302558
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "101",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Faculty Row",
+    "building": "university",
+    "name": "Residential College North"
+  }
+},
+{
+  "type": "way",
+  "id": 318280445,
+  "center": {
+    "lat": 34.3685417,
+    "lon": -89.5311355
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "100",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Faculty Row",
+    "building": "university",
+    "layer": "1",
+    "name": "Residential College South"
+  }
+},
+{
+  "type": "way",
+  "id": 318282634,
+  "center": {
+    "lat": 34.3670293,
+    "lon": -89.5322551
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "555",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Grove Loop",
+    "building": "university",
+    "layer": "1",
+    "name": "Farley Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318283082,
+  "center": {
+    "lat": 34.3680103,
+    "lon": -89.5354385
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "13",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Women's Terrace West",
+    "building": "university",
+    "name": "Deaton Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318283108,
+  "center": {
+    "lat": 34.3687106,
+    "lon": -89.5355827
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "61",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Women's Terrace West",
+    "building": "university",
+    "name": "Stewart Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318283258,
+  "center": {
+    "lat": 34.3688521,
+    "lon": -89.5340028
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "133",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Women's Terrace East",
+    "building": "university",
+    "name": "Brown Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318283485,
+  "center": {
+    "lat": 34.3680577,
+    "lon": -89.5337665
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "207",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Women's Terrace East",
+    "building": "university",
+    "name": "Hefley Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318284119,
+  "center": {
+    "lat": 34.3674133,
+    "lon": -89.5318942
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "60",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Circle",
+    "building": "university",
+    "name": "Sally McDonnell Barksdale Honors College"
+  }
+},
+{
+  "type": "way",
+  "id": 318284168,
+  "center": {
+    "lat": 34.3677890,
+    "lon": -89.5320747
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "84",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Circle",
+    "building": "university",
+    "name": "Kappa Delta House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284279,
+  "center": {
+    "lat": 34.3681818,
+    "lon": -89.5322218
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "96",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Circle",
+    "building": "university",
+    "name": "Delta Delta Delta House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284298,
+  "center": {
+    "lat": 34.3676389,
+    "lon": -89.5332484
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "73",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Row",
+    "building": "university",
+    "name": "Phi Mu House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284456,
+  "center": {
+    "lat": 34.3680294,
+    "lon": -89.5332403
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "89",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Row",
+    "building": "university",
+    "name": "Delta Gamma House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284523,
+  "center": {
+    "lat": 34.3684489,
+    "lon": -89.5333351
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "127",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Row",
+    "building": "university",
+    "name": "Lenoir House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284619,
+  "center": {
+    "lat": 34.3690368,
+    "lon": -89.5332755
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "169",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Row",
+    "building": "university",
+    "name": "Kappa Kappa Gamma House"
+  }
+},
+{
+  "type": "way",
+  "id": 318284665,
+  "center": {
+    "lat": 34.3700241,
+    "lon": -89.5333246
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "42",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Northgate Square",
+    "building": "university",
+    "name": "Northgate Apartments #C"
+  }
+},
+{
+  "type": "way",
+  "id": 318284666,
+  "center": {
+    "lat": 34.3699359,
+    "lon": -89.5329194
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "223",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Sorority Row",
+    "building": "university",
+    "name": "Northgate Apartments #A"
+  }
+},
+{
+  "type": "way",
+  "id": 318284667,
+  "center": {
+    "lat": 34.3696042,
+    "lon": -89.5332647
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "187",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Northgate Drive",
+    "building": "university",
+    "name": "Northgate Apartments #B"
+  }
+},
+{
+  "type": "way",
+  "id": 318285187,
+  "center": {
+    "lat": 34.3698843,
+    "lon": -89.5346401
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "115",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Northgate Drive",
+    "building": "university",
+    "name": "Crosby Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 318286150,
+  "center": {
+    "lat": 34.3695211,
+    "lon": -89.5356397
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "544",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Alpha Omicron Pi House"
+  }
+},
+{
+  "type": "way",
+  "id": 318286185,
+  "center": {
+    "lat": 34.3700967,
+    "lon": -89.5354164
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "592",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Alpha Chi Omega House"
+  }
+},
+{
+  "type": "way",
+  "id": 318286215,
+  "center": {
+    "lat": 34.3707055,
+    "lon": -89.5353187
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "642",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Pi Beta Phi House"
+  }
+},
+{
+  "type": "way",
+  "id": 318286270,
+  "center": {
+    "lat": 34.3712638,
+    "lon": -89.5353025
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "678",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "university",
+    "name": "Chi Omega House"
+  }
+},
+{
+  "type": "way",
+  "id": 318288272,
+  "center": {
+    "lat": 34.3597642,
+    "lon": -89.5379841
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "328",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Hill Dr",
+    "building": "yes",
+    "name": "Ole Miss Track and Field Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 318868316,
+  "center": {
+    "lat": 34.3749549,
+    "lon": -89.5263562
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "amenity": "community_centre",
+    "building": "yes",
+    "name": "Price Activity Center",
+    "operator": "Oxford Park Commission"
+  }
+},
+{
+  "type": "way",
+  "id": 318870302,
+  "center": {
+    "lat": 34.3720171,
+    "lon": -89.5249707
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "building": "yes",
+    "name": "Boys and Girls Club"
+  }
+},
+{
+  "type": "way",
+  "id": 397520152,
+  "center": {
+    "lat": 34.3628987,
+    "lon": -89.5358727
+  },
+  "tags": {
+    "building": "stadium",
+    "name": "Pavilion at Ole Miss",
+    "wikidata": "Q21196637"
+  }
+},
+{
+  "type": "way",
+  "id": 560123964,
+  "center": {
+    "lat": 34.3676459,
+    "lon": -89.5395039
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "291",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "residential",
+    "layer": "1",
+    "name": "Residence Hall 3"
+  }
+},
+{
+  "type": "way",
+  "id": 560123965,
+  "center": {
+    "lat": 34.3680965,
+    "lon": -89.5394787
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "293",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "residential",
+    "building:levels": "5",
+    "name": "Residence Hall 2"
+  }
+},
+{
+  "type": "way",
+  "id": 566413556,
+  "center": {
+    "lat": 34.3695987,
+    "lon": -89.5393213
+  },
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "7",
+    "fee": "yes",
+    "name": "North Parking Structure",
+    "park_ride": "no",
+    "parking": "multi-storey",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 596185229,
+  "center": {
+    "lat": 34.3704023,
+    "lon": -89.5339469
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "university",
+    "name": "Residence Hall 1"
+  }
+},
+{
+  "type": "way",
+  "id": 596654472,
+  "center": {
+    "lat": 34.3681607,
+    "lon": -89.5478994
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "1401",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue West",
+    "building": "yes",
+    "name": "Rainbow Cleaners",
+    "shop": "dry_cleaning"
+  }
+},
+{
+  "type": "way",
+  "id": 596689188,
+  "center": {
+    "lat": 34.3557913,
+    "lon": -89.5430138
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "1000",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Front Street",
+    "building": "yes",
+    "name": "U.S. Forest Service"
+  }
+},
+{
+  "type": "way",
+  "id": 599925947,
+  "center": {
+    "lat": 34.3679540,
+    "lon": -89.5249770
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "501",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue East",
+    "building": "church",
+    "building:levels": "0",
+    "name": "Christ Temple CME"
+  }
+},
+{
+  "type": "way",
+  "id": 599925950,
+  "center": {
+    "lat": 34.3683035,
+    "lon": -89.5267657
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "305",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue East",
+    "building": "hotel",
+    "building:levels": "5",
+    "name": "Courtyard by Marriott"
+  }
+},
+{
+  "type": "way",
+  "id": 599927181,
+  "center": {
+    "lat": 34.3676651,
+    "lon": -89.5264103
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "308",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue East",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Star Package Store",
+    "shop": "alcohol"
+  }
+},
+{
+  "type": "way",
+  "id": 599927182,
+  "center": {
+    "lat": 34.3676604,
+    "lon": -89.5261527
+  },
+  "tags": {
+    "addr:city": "Oxford",
+    "addr:housenumber": "324",
+    "addr:postcode": "38655",
+    "addr:state": "MS",
+    "addr:street": "Jackson Avenue East",
+    "building": "yes",
+    "building:levels": "1",
+    "name": "Dunbar Davis, PLLC",
+    "office": "lawyer"
+  }
+},
+{
+  "type": "way",
+  "id": 601722606,
+  "center": {
+    "lat": 34.3583124,
+    "lon": -89.5359165
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "200",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Athletics Lane",
+    "alt_name": "William F. Galtney Indoor Tennis Center",
+    "building": "university",
+    "name": "Indoor Tennis Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 623908309,
+  "center": {
+    "lat": 34.3723976,
+    "lon": -89.5377074
+  },
+  "tags": {
+    "addr:state": "MS",
+    "building": "yes",
+    "name": "Ole Miss Wesley Foundation"
+  }
+},
+{
+  "type": "way",
+  "id": 624122928,
+  "center": {
+    "lat": 34.3701436,
+    "lon": -89.5362402
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "yes",
+    "name": "Alpha Delta Pi House"
+  }
+},
+{
+  "type": "way",
+  "id": 624122929,
+  "center": {
+    "lat": 34.3708362,
+    "lon": -89.5360197
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "university",
+    "name": "Alpha Phi House"
+  }
+},
+{
+  "type": "way",
+  "id": 645459726,
+  "center": {
+    "lat": 34.3645019,
+    "lon": -89.5398555
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "university",
+    "name": "Delta Tau Delta House"
+  }
+},
+{
+  "type": "way",
+  "id": 856515420,
+  "center": {
+    "lat": 34.3709161,
+    "lon": -89.5251172
+  },
+  "tags": {
+    "building": "school",
+    "name": "Central Elementary School"
+  }
+},
+{
+  "type": "way",
+  "id": 969209390,
+  "center": {
+    "lat": 34.3662888,
+    "lon": -89.5349140
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1944",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "school",
+    "building:levels": "3",
+    "name": "Bryant Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 969209391,
+  "center": {
+    "lat": 34.3661850,
+    "lon": -89.5357678
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1896",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "University Circle",
+    "building": "university",
+    "name": "George Peabody Building"
+  }
+},
+{
+  "type": "way",
+  "id": 969209392,
+  "center": {
+    "lat": 34.3664867,
+    "lon": -89.5376142
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "11",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Galtney-Lott Plaza",
+    "building": "university",
+    "name": "Odom Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 969209393,
+  "center": {
+    "lat": 34.3665319,
+    "lon": -89.5373752
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "25",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Galtney-Lott Plaza",
+    "building": "university",
+    "name": "Trent Lott Leadership Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 969209394,
+  "center": {
+    "lat": 34.3664416,
+    "lon": -89.5371209
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "37",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Galtney-Lott Plaza",
+    "building": "university",
+    "name": "Deupree Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 969209396,
+  "center": {
+    "lat": 34.3603254,
+    "lon": -89.5360530
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "1810",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Manning Way",
+    "building": "yes",
+    "leisure": "sports_centre",
+    "name": "Olivia and Archie Manning Athletic Performance Center"
+  }
+},
+{
+  "type": "way",
+  "id": 1094533339,
+  "center": {
+    "lat": 34.3638715,
+    "lon": -89.5352107
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "751",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Anderson Hall"
+  }
+},
+{
+  "type": "way",
+  "id": 1094894097,
+  "center": {
+    "lat": 34.3651036,
+    "lon": -89.5370566
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "30",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Library Lane",
+    "building": "university",
+    "building:levels": "2",
+    "name": "George Street University House"
+  }
+},
+{
+  "type": "way",
+  "id": 1244786202,
+  "center": {
+    "lat": 34.3639690,
+    "lon": -89.5341017
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "801",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "All American Drive",
+    "building": "university",
+    "name": "Duff Center for Science and Technology Innovation"
+  }
+},
+{
+  "type": "way",
+  "id": 1422196005,
+  "center": {
+    "lat": 34.3594657,
+    "lon": -89.5384113
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Jerry Hollingsworth XC Facility"
+  }
+},
+{
+  "type": "way",
+  "id": 1441733784,
+  "center": {
+    "lat": 34.3679116,
+    "lon": -89.5439466
+  },
+  "tags": {
+    "addr:city": "University",
+    "addr:housenumber": "71",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "addr:street": "Rebel Drive",
+    "building": "yes",
+    "name": "Kappa Alpha House"
+  }
+},
+{
+  "type": "way",
+  "id": 1472847862,
+  "center": {
+    "lat": 34.3622511,
+    "lon": -89.5362868
+  },
+  "tags": {
+    "access": "no",
+    "addr:city": "University",
+    "addr:postcode": "38677",
+    "addr:state": "MS",
+    "building": "yes",
+    "fee": "yes",
+    "name": "Pavilion Parking Garage",
+    "surface": "paved"
+  }
+}
+
+  ]
+}
