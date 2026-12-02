@@ -25,3 +25,8 @@ test('api: gate, validation, round trip', async () => {
   const m = await call(map, campus);
   assert.equal(m.body.buildings[b].down, 120);
 });
+test('heat hue runs red -> green', async () => {
+  const { heatHue } = await import('../js/tier.js');
+  assert.equal(heatHue(1), 0); assert.equal(heatHue(300), 125);
+  assert.ok(heatHue(20) > heatHue(10) && heatHue(10) > heatHue(5));
+});

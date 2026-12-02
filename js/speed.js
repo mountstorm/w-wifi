@@ -11,31 +11,50 @@ async function latency(n = 9) {
     rtts.push(performance.now() - t);
   }
   rtts.shift(); // first one pays for DNS + TLS
-  const jitter = rtts.slice(1).reduce((s, v, i) => s + Math.abs(v - rtts[i]), 0) / (rtts.length - 1);
+  const jitter = median(rtts.slice(1).map((v, i) => Math.abs(v - rtts[i]))); // median, so one stray slow ping can't skew it
   return { latency: median(rtts), jitter };
 }
 
-async function download(streams = 4, bytes = 12e6, maxMs = 7000) {
-  const stop = new AbortController();
-  setTimeout(() => stop.abort(), maxMs);
-  let got = 0;
-  const t = performance.now();
-  await Promise.all(Array.from({ length: streams }, async () => {
-    try {
-      const r = await fetch(`${BASE}/__down?bytes=${bytes}&r=${Math.random()}`, { cache: 'no-store', signal: stop.signal });
-      const reader = r.body.getReader();
-      for (;;) { const { done, value } = await reader.read(); if (done) break; got += value.length; }
-    } catch (e) { if (e.name !== 'AbortError') throw e; }
-  }));
-  return mbps(got, performance.now() - t);
+// Steady-state throughput, like Ookla/fast.com: run several streams for TEST_MS and drop the first RAMP_MS
+// (TCP slow start makes short tests read far too low — the old 12 MB test read half the real speed).
+const RAMP_MS = 1500, TEST_MS = 7000, STREAMS = 6;
+async function steady(stream) {
+  const stop = new AbortController(), t0 = performance.now();
+  let bytes = 0, mark = null, last = t0;
+  const tick = (n) => { last = performance.now(); bytes += n; if (!mark && last - t0 >= RAMP_MS) mark = { t: last, bytes }; };
+  setTimeout(() => stop.abort(), TEST_MS);
+  await Promise.all(Array.from({ length: STREAMS }, () => stream(tick, stop.signal)));
+  return mark && last > mark.t ? mbps(bytes - mark.bytes, last - mark.t) : bytes ? mbps(bytes, last - t0) : 0; // shortcut: lower bound on very slow links
 }
 
-async function upload(streams = 4, bytes = 2e6) {
-  const body = new Uint8Array(bytes);
-  const t = performance.now();
-  await Promise.all(Array.from({ length: streams }, () => fetch(`${BASE}/__up`, { method: 'POST', body, cache: 'no-store' })));
-  return mbps(streams * bytes, performance.now() - t);
-}
+const download = () => steady(async (tick, signal) => {
+  try {
+    while (!signal.aborted) {
+      const r = await fetch(`${BASE}/__down?bytes=25000000&r=${Math.random()}`, { cache: 'no-store', signal });
+      const reader = r.body.getReader();
+      for (;;) { const { done, value } = await reader.read(); if (done) break; tick(value.length); }
+    }
+  } catch (e) { if (e.name !== 'AbortError') throw e; }
+});
+
+// Upload counts a chunk only once the server has answered (XHR progress events count bytes still in the local send buffer
+// and read 1.5-2x too high). Chunks adapt to ~1 s of data so fast links aren't dominated by per-request overhead.
+const upload = () => {
+  const zeros = new Uint8Array(16e6);
+  return steady((tick, signal) => new Promise((resolve, reject) => {
+    let size = 1e6;
+    const send = () => {
+      if (signal.aborted) return resolve();
+      const x = new XMLHttpRequest(), t = performance.now(), n = Math.round(size);
+      x.open('POST', `${BASE}/__up`);
+      x.onload = () => { tick(n); size = Math.min(16e6, Math.max(25e4, (n / (performance.now() - t)) * 1000)); send(); };
+      x.onerror = () => reject(new Error('upload failed'));
+      signal.addEventListener('abort', () => { x.abort(); resolve(); }, { once: true });
+      x.send(zeros.subarray(0, n));
+    };
+    send();
+  }));
+};
 
 /** Runs the test; calls onStep('latency' | 'download' | 'upload') as each phase starts. */
 export async function runSpeedTest(onStep = () => {}) {

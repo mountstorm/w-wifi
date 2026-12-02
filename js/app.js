@@ -1,17 +1,20 @@
 import { tier } from './tier.js';
 import { runSpeedTest } from './speed.js';
+import { createHeat } from './heat.js';
 
 const $ = (id) => document.getElementById(id);
 const PERSON = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>';
 const fmt = (s) => `↓ ${Math.round(s.down)} · ↑ ${Math.round(s.up)} Mbps · ${Math.round(s.lat)} ms`;
 
-const pinIcon = (cls, size, inner = '') => L.divIcon({ className: '', iconSize: [size, size], html: `<div class="pin ${cls}"><i class="halo"></i><i class="halo"></i><b class="core">${inner}</b></div>` });
+const bldIcon = (cls) => L.divIcon({ className: '', iconSize: cls ? [16, 16] : [10, 10], html: `<div class="dot ${cls}"></div>` });
+// The user is a blue pin (blue never appears in the speed scale); after a test a badge shows their result in its tier colour.
+const meIcon = (badge, cls) => L.divIcon({ className: '', iconSize: [64, 64], html: `<div class="me"><i class="halo"></i><b class="core">${PERSON}</b>${badge ? `<em class="badge ${cls}">${badge}</em>` : ''}</div>` });
 const dist = (a, b) => { // metres, haversine
   const r = (x) => (x * Math.PI) / 180, h = Math.sin(r(b.lat - a.lat) / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(r(b.lon - a.lon) / 2) ** 2;
   return 12742000 * Math.asin(Math.sqrt(h));
 };
 
-let buildings, stats = {}, map, me, markers = {}, nearest = [];
+let buildings, stats = {}, map, heat, me, markers = {}, nearest = [];
 
 async function loadStats() {
   const res = await fetch('/api/map', { cache: 'no-store' });
@@ -25,16 +28,17 @@ function popup(b) {
   const el = document.createElement('div'), s = stats[b.id];
   el.innerHTML = '<b></b><span></span>';
   el.firstChild.textContent = b.name;
-  el.lastChild.textContent = s ? `${fmt(s)} · ${Math.round(s.jit)} ms jitter · ${s.n} test${s.n > 1 ? 's' : ''} in the last 2 h` : 'No recent tests here yet';
+  el.lastChild.textContent = s ? `${fmt(s)} · ${Math.round(s.jit)} ms jitter · ${s.n} test${s.n > 1 ? 's' : ''} in the last 2 h` : 'No recent tests here yet — be the first: connect to campus WiFi, stand here and run a test.';
   return el;
 }
 
 function drawBuildings() {
   for (const b of buildings) {
-    const s = stats[b.id], icon = s ? pinIcon(tier(s.down), 72) : pinIcon('none', 22);
+    const s = stats[b.id], icon = bldIcon(s ? tier(s.down) : '');
     if (markers[b.id]) markers[b.id].setIcon(icon).setPopupContent(popup(b));
     else markers[b.id] = L.marker([b.lat, b.lon], { icon, title: b.name, riseOnHover: true }).bindPopup(popup(b)).addTo(map);
   }
+  heat.draw();
 }
 
 function showNearby() {
@@ -50,7 +54,7 @@ function showNearby() {
 
 function onPosition({ coords }) {
   const pos = [coords.latitude, coords.longitude], first = !me;
-  me ??= L.marker(pos, { icon: pinIcon('', 96, PERSON), zIndexOffset: 1000, keyboard: false }).addTo(map);
+  me ??= L.marker(pos, { icon: meIcon(), zIndexOffset: 1000, keyboard: false }).addTo(map);
   me.setLatLng(pos);
   if (first) map.setView(pos, 17);
 
@@ -70,7 +74,7 @@ async function test() {
   const labels = { latency: 'Checking latency…', download: 'Testing download…', upload: 'Testing upload…' };
   try {
     const r = await runSpeedTest((step) => ($('status').textContent = labels[step]));
-    me.setIcon(pinIcon(tier(r.d), 96, PERSON));
+    me.setIcon(meIcon(`↓ ${r.d}`, tier(r.d)));
     $('status').textContent = `↓ ${r.d} · ↑ ${r.u} Mbps · ${r.l} ms latency · ${r.j} ms jitter`;
     const res = await fetch('/api/measure', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ b: $('bld').value, ...r }) });
     if (res.status === 429) $('status').textContent += ' — too many tests, wait a minute to share the next one.';
@@ -99,9 +103,10 @@ async function init() {
   if (!ok) return void ($('gate').hidden = false);
 
   const lats = buildings.map((b) => b.lat), lons = buildings.map((b) => b.lon);
-  const bounds = L.latLngBounds([Math.min(...lats), Math.min(...lons)], [Math.max(...lats), Math.max(...lons)]).pad(0.25);
-  map = L.map('map', { maxBounds: bounds.pad(0.5), minZoom: 15, maxZoom: 19 }).fitBounds(bounds);
+  const bounds = L.latLngBounds([Math.min(...lats), Math.min(...lons)], [Math.max(...lats), Math.max(...lons)]).pad(0.06);
+  map = L.map('map', { maxBounds: bounds.pad(0.8), minZoom: 15, maxZoom: 19, zoomAnimation: false }).fitBounds(bounds);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+  heat = createHeat(map, () => buildings.filter((b) => stats[b.id]).map((b) => ({ lat: b.lat, lon: b.lon, down: stats[b.id].down })), bounds);
   drawBuildings();
 
   $('intro').hidden = false;

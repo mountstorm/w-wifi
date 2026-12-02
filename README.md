@@ -5,7 +5,8 @@ Crowd-sourced WiFi speed heatmap for the University of Mississippi campus. Stude
 ## How it works
 - **Campus-only gate.** The server checks the request's public IP against Ole Miss's registered block (`130.74.0.0/16`, ARIN org OLEMISS). Home, office and cellular IPs get an error page and no data.
 - **Location stays on the device.** GPS is used in the browser to find the nearest building. Only the building id and four numbers (download, upload, latency, jitter) are sent. No accounts, no cookies, no stored coordinates, no stored IP (rate limiting uses a salted hash that expires in 60 s).
-- **Speed test** runs in the browser against Cloudflare's public speed endpoints.
+- **Speed test** runs in the browser against Cloudflare's public speed endpoints: 6 parallel streams for 7 s per direction, with the first 1.5 s (TCP ramp-up) discarded, like Ookla/fast.com. Upload counts only chunks the server has acknowledged.
+- **Why it won't match fast.com/Ookla exactly:** each tool tests a different few seconds, against a different server (fast.com uses Netflix's, Ookla a nearby ISP server), and WiFi speed swings a lot second to second. A single test is a sample; the map shows the median of recent tests and how many there were.
 - **Map** is the real OpenStreetMap; building names come from OSM (`data/osm-raw.json` → `scripts/build-buildings.mjs` → `data/buildings.json`).
 - **Colours** (download Mbps): green 300 / 150 / 75, yellow 50 / 30 / 15, red 8 / 3 / <3 (dark / medium / light).
 
