@@ -19,6 +19,8 @@ npm test
 Without `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` it uses in-memory storage. Deploys to Vercel as-is (static files + `api/`); set those two vars and a random `RL_SALT`.
 
 ## Known limits
+- **Latency reads high.** On campus WiFi, fast.com showed ~21 ms while w-wifi showed 68-81 ms: w-wifi times a full HTTPS request to Cloudflare (TCP connect alone was ~35 ms), so it includes server response time. Treat it as a relative number between buildings, not as a ping.
+- **Accuracy so far** (one Mac, Weir Hall, back to back with fast.com): download within fast.com's own run-to-run spread (90-120 Mbps); upload within about 25%. Not yet checked against Ookla or on a second device.
 - IPv4 only; the campus VPN counts as campus; indoor GPS is rough, so the building dropdown lets the user correct it.
 - OSM tiles are fine for a small project; heavy traffic needs a tile provider.
 - Data © OpenStreetMap contributors (ODbL).
